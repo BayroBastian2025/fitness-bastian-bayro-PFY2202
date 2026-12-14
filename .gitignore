@@ -1,0 +1,17 @@
+# Dependencias
+/node_modules
+
+# Pruebas y cobertura
+/coverage
+/cypress/screenshots
+/cypress/videos
+/cypress/downloads
+
+# Build
+/build
+
+# Varios
+.DS_Store
+.env.local
+.eslintcache
+npm-debug.log*
